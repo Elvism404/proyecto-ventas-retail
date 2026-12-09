@@ -1,0 +1,101 @@
+﻿IdVenta,FECHA,Producto,Categor?a,Cant.,PrecioUnitario,M?todo de Pago,Sucursal
+1042,03/10/24,Coj?n,HOGAR,,59.11,TARJETA,Tienda Centro
+1059,06/06/2024,  SANDALIAS  , Calzado ,3,83.55,tarjeta de credito,Tienda Centro
+1054,20/04/2025,Zapatillas,CALZADO,3,,tarjeta,Tienda Centro
+1078,,BOTAS,Calzado,4,52.86,Tarjeta de credito,Tienda Centro
+1007,01-19-2025,VESTIDO,Ropa,2,34.05 USD,  efectivo,Tienda Centro
+1043,03/05/2025,Chaqueta, Ropa ,,41.21,  TARJETA,  Tienda Centro
+1056,25/03/25,,Accesorios,dos,$21.84,TARJETA DE CREDITO,Tienda Centro
+1093,,,CALZADO,1,55.28 USD,tarjeta de credito,Tienda Centro
+1044,02-02-2025,Manta,Hogar,dos,24.44,Efectivo,Tienda Centro
+1058,,  Zapatillas  ,calzado,2,$95.84,Transferencia,Tienda Centro
+1028,2025-04-12,chaqueta,ropa,2,$32.49,TARJETA DE CREDITO,Tienda Centro
+1020,2025-03-24, Reloj ,Accesorios,5,37.64,tarjeta,Tienda Centro
+1063,03-25-2025,Mocasines, Calzado ,3,$81.68,TARJETA,Tienda Centro
+1032,06-01-2024, Cintur?n ,ACCESORIOS,4,51.49,TARJETA,Tienda Centro
+1021,03/01/25,  MANTA  ,Hogar,4,$20.04, Tarjeta de credito ,tienda centro
+1034,11-23-2024,Gafas de sol,ACCESORIOS,5,$25.09,Tarjeta de credito,Tienda Centro
+1008,2024-05-16,Toalla,,2,$67.86,Tarjeta de credito,Tienda Centro
+1089,18/04/24, Camiseta ,Ropa,1,77.12,EFECTIVO,Tienda Centro
+1072,15/05/25,Botas,calzado,5,64.59,Transferencia,Tienda Centro
+1095,12/04/2024,VASO,Hogar,5,$ 69.65,tarjeta,TIENDA CENTRO
+1055,04/07/2024, Pantal?n , Ropa ,1,28.38,TARJETA,Tienda Centro
+1009,, Mocasines , Calzado ,dos,72.84,Tarjeta,Tienda Centro
+1048,01/01/2024,L?MPARA,hogar,1,$32.39,efectivo,TIENDA CENTRO
+1087,,  Camiseta  ,ROPA,1,,Efectivo,Tienda Centro
+1092,01-21-2025,manta, Hogar ,5,47.94,Tarjeta,TIENDA CENTRO
+1053,02-27-2024,Coj?n, Hogar ,2,$ 45.75,Transferencia,TIENDA CENTRO
+1018,05-03-2025,Manta,Hogar,1,$25.12,transferencia,TIENDA CENTRO
+1068,09/01/25,vaso,Hogar,2,$50.45,  Tarjeta de credito,TIENDA CENTRO
+1074,29/09/24,Vaso,Hogar,1,,  Tarjeta de credito,TIENDA CENTRO
+1061,01-30-2024,  coj?n  , Hogar ,1,39.23, Tarjeta ,Tienda Centro
+1035,16/09/24,toalla,HOGAR,,62.65 USD,Tarjeta,Tienda Centro
+1063,03-25-2025,Mocasines, Calzado ,3,$81.68,TARJETA,Tienda Centro
+1085,03-22-2025,Mocasines,  Calzado,5,$57.59,efectivo,Tienda Centro
+1038,03-19-2024,  MANTA  ,Hogar,,44.41 USD,efectivo,tienda centro
+1064,17/10/24,reloj,  Accesorios,3,38.48,tarjeta de credito,Tienda Centro
+1080,29/04/2025,botas, Calzado ,3,$ 48.03,TARJETA,Tienda Centro
+1051,09-07-2024,  Botas  ,  Calzado,,99.66,  efectivo,TIENDA CENTRO
+1066,02-10-2024,  Botas  ,Calzado,2,,Efectivo,TIENDA CENTRO
+1050,2024-06-14,  Pantal?n  ,Ropa,1,65.65,TARJETA,Tienda Centro
+1037,11/04/2024, Vestido ,Ropa,dos,73.36,Transferencia,  Tienda Centro
+1068,09/01/25,vaso,Hogar,2,$50.45,  Tarjeta de credito,TIENDA CENTRO
+1005,2025-03-29,  CHAQUETA  ,ropa,3,72.10, Efectivo ,Tienda Centro
+1005,2025-03-29,  CHAQUETA  ,ropa,3,72.10, Efectivo ,TIENDA CENTRO
+1002,01-04-2025,Botas,Calzado,,,Tarjeta, Tienda Centro 
+1025,25/01/2025,   Cintur?n   ,accesorios,5,,Tarjeta de credito,Tienda Centro
+1081,10-08-2024,Reloj,ACCESORIOS,5,42.95,tarjeta de credito,Tienda Centro
+1052,2024-01-10,,  Accesorios,1,58.94 USD,efectivo, Tienda Centro 
+1001,2024-12-14,  Manta,  Hogar,dos,39.94,  TARJETA,TIENDA CENTRO
+1019,04/01/25,camiseta, Ropa ,1,33.86,  Transferencia,Tienda Centro
+1011,23/06/2024,camiseta,ropa,,34.02,Efectivo,Tienda Centro
+1090,04-20-2025,Gorra, Accesorios ,,$56.53,efectivo,Tienda Centro
+1012,2024-02-27,Zapatillas,calzado,dos,, efectivo ,Tienda Centro
+1047,04-15-2025,  Gorra,  Accesorios,3,74.97,,Tienda Centro
+1027,16/09/24, Gorra ,Accesorios,2,$ 30.88, Efectivo ,Tienda Centro
+1024,,  Gorra,Accesorios,3,65.64,TRANSFERENCIA,Tienda Centro
+1076,05/03/24, L?mpara ,Hogar,3,44.74,efectivo,Tienda Centro
+1049,2024-11-02,botas,,5,$59.94,Transferencia,TIENDA CENTRO
+1094,12-19-2024,L?mpara,Hogar,2,22.26,  TARJETA,Tienda Centro
+1014,10/08/24,PANTAL?N, Ropa ,1,$ 33.91,efectivo,Tienda Centro
+1017,02/01/24,  Camiseta,Ropa,1,74.14,EFECTIVO,Tienda Centro
+1015,21/03/2024,VASO,Hogar,1,36.12 USD,TARJETA DE CREDITO,Tienda Centro
+1054,20/04/2025,Zapatillas,CALZADO,3,,tarjeta,Tienda Centro
+1077,2024-03-06,Sudadera,Ropa,1,51.79 USD, Tarjeta de credito , Tienda Centro 
+1046,28/09/24, Camiseta ,ropa,1,37.32,TARJETA DE CREDITO,Tienda Centro
+1070,21/02/2025,SUDADERA,Ropa,,57.65,,Tienda Centro
+1045,04-17-2025,  Sandalias,Calzado,,$65.69,Efectivo,Tienda Centro
+1033,2025-03-06,Botas,Calzado,,$ 58.75, Tarjeta ,Tienda Centro
+1041,23/03/2024,,Hogar,,29.64,  TARJETA, Tienda Centro 
+1036,07/11/2024, Toalla ,hogar,,28.71,tarjeta,Tienda Centro
+1091,03/10/2024,Gafas de sol,ACCESORIOS,3,50.40, Transferencia ,tienda centro
+1057,01/03/2025,  Bolso  ,ACCESORIOS,2,29.01,TARJETA,Tienda Centro
+1026,04-01-2024,,Accesorios,3,$ 35.28, Transferencia ,TIENDA CENTRO
+1003,28/02/2024,Camiseta,Ropa,2,36.45,Tarjeta,Tienda Centro
+1039,10/07/2024,  Sudadera,Ropa,dos,45.90,,Tienda Centro
+1060,02/05/2024,vaso,  Hogar,3,32.22,Tarjeta de credito,Tienda Centro
+1079,2024-08-31,Sandalias,CALZADO,4,75.48,tarjeta,TIENDA CENTRO
+1083,2024-05-15,  Sandalias,CALZADO,dos,80.01,efectivo,TIENDA CENTRO
+1065,2025-04-29,  L?mpara,  Hogar,1,$23.35,efectivo,Tienda Centro
+1013,30/05/2024,Mocasines,Calzado,4,$97.33,Efectivo,TIENDA CENTRO
+1010,24/11/24,, Accesorios ,3,64.87, Tarjeta ,Tienda Centro
+1062,05-03-2024,Gafas de sol, Accesorios ,3,$51.89,Efectivo,Tienda Centro
+1029,24/02/24,Gorra,Accesorios,,46.50,Tarjeta de credito,Tienda Centro
+1016,2024-08-20,MOCASINES,  Calzado,3,77.60,efectivo,Tienda Centro
+1040,25/01/2025,,Accesorios,,57.45,Tarjeta de credito,Tienda Centro
+1075,27/01/2025,Coj?n,  Hogar,1,$ 44.58, Tarjeta ,Tienda Centro
+1082,25/03/2024,, Calzado ,3,74.78,EFECTIVO,TIENDA CENTRO
+1031,11-16-2024,Manta,  Hogar,dos,$ 52.55, Tarjeta de credito ,Tienda Centro
+1023,12/05/25,PANTAL?N,Ropa,5,37.97,EFECTIVO,Tienda Centro
+1022,14/05/24,VASO,Hogar,1,58.62, Efectivo ,Tienda Centro
+1004,12-15-2024,L?MPARA,Hogar,4,41.89,transferencia,Tienda Centro
+1030,21/03/25,Vaso, Hogar ,2,26.66,efectivo,TIENDA CENTRO
+1067,2024-02-13, Zapatillas ,Calzado,3,93.69,TARJETA DE CREDITO,Tienda Centro
+1007,01-19-2025,VESTIDO,Ropa,2,34.05 USD,  efectivo,TIENDA CENTRO
+1071,02-05-2024, Toalla ,hogar,3,28.44, Tarjeta de credito ,TIENDA CENTRO
+1088,,  TOALLA  ,Hogar,1,22.20 USD,transferencia,Tienda Centro
+1073,24/01/25,TOALLA,hogar,1,15.01,Tarjeta de credito,Tienda Centro
+1086,06/11/24,  Botas,Calzado,2,$73.67, Tarjeta ,Tienda Centro
+1006,01/10/24,  VESTIDO  ,Ropa,dos,79.73,Tarjeta,Tienda Centro
+1084,27/09/24,bolso,Accesorios,2,$49.12,Transferencia,Tienda Centro
+1069,05/09/24,Reloj,  Accesorios,3,25.89,Efectivo,  Tienda Centro

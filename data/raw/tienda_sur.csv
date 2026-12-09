@@ -1,0 +1,101 @@
+﻿id_venta,fecha,producto,categor?a,cantidad,precio unitario,metodo_pago,sucursal
+1044,17/10/2024,Vaso,Hogar,4,46.93 USD, Efectivo ,Tienda Sur
+1053,13/04/2025,Gafas de sol,accesorios,3,64.05,efectivo,tienda sur
+1088,16/07/2024,,ropa,1,$49.45,tarjeta,Tienda Sur
+1051,21/07/24,chaqueta, Ropa ,2,$69.60,tarjeta,Tienda Sur
+1030,28/01/25,Toalla,Hogar,3,16.70,Tarjeta de credito,TIENDA SUR
+1029,07/03/2025, Sudadera , Ropa ,2,40.10 USD,EFECTIVO,Tienda Sur
+1064,17/01/2025, Manta ,HOGAR,2,30.92 USD,efectivo,Tienda Sur
+1028,15/06/2024,Cintur?n,Accesorios,3,58.32,tarjeta,Tienda Sur
+1091,27/08/24, L?mpara ,Hogar,3,$60.68,tarjeta,Tienda Sur
+1087,02/02/24,Sandalias, Calzado ,1,$73.47,TARJETA DE CREDITO,Tienda Sur
+1058,12/03/2024, Chaqueta ,Ropa,3,37.09,TRANSFERENCIA,Tienda Sur
+1059,06/05/24,Vaso,Hogar,1,54.19,efectivo,Tienda Sur
+1041,18/04/24,Vaso,,1,34.42, Tarjeta de credito ,Tienda Sur
+1070,04/07/24, Zapatillas ,Calzado,3,$ 68.16,TARJETA,Tienda Sur
+1018,24/03/2024,L?mpara,Hogar,3,$30.15,TARJETA,Tienda Sur
+1090,,Manta,hogar,dos,20.81,Tarjeta,Tienda Sur
+1015,09-30-2024,CAMISETA,ROPA,2,$41.25,TARJETA,Tienda Sur
+1020,13/07/2024,Cintur?n,Accesorios,1,35.14,efectivo,Tienda Sur
+1043,,L?mpara,Hogar,dos,34.11,Tarjeta,Tienda Sur
+1007,,L?mpara,hogar,1,$ 15.23,Efectivo,Tienda Sur
+1082,22/03/2024,botas,CALZADO,,$94.55,transferencia,TIENDA SUR
+1031,01/02/2025,chaqueta,  Ropa,1,28.85,efectivo,tienda sur
+1038,24/07/24,Cintur?n,Accesorios,3,$44.64, Tarjeta ,Tienda Sur
+1077,25/01/24, Botas ,  Calzado,2,70.11 USD,tarjeta,Tienda Sur
+1071,04-22-2024,GORRA,Accesorios,4,$ 65.43,Tarjeta,Tienda Sur
+1042,12/04/2025,Vaso, Hogar ,dos,15.69,efectivo,TIENDA SUR
+1005,09/12/24,bolso,Accesorios,2,$44.85,efectivo, Tienda Sur 
+1057,15/05/2024,Sudadera,ROPA,2,77.69,Tarjeta de credito,Tienda Sur
+1026,22/04/2024,  Vestido, Ropa ,3,28.51,Efectivo,Tienda Sur
+1086,01/11/2024,chaqueta,ROPA,,$39.94,Efectivo,Tienda Sur
+1004,17/04/2024,Cintur?n,Accesorios,2,36.46, Efectivo ,Tienda Sur
+1007,,L?mpara,hogar,1,$ 15.23,Efectivo,Tienda Sur
+1092,27/09/2024,Coj?n,Hogar,dos,$64.27,Tarjeta de credito,Tienda Sur
+1019,24/08/2024, Gafas de sol ,Accesorios,3,37.04,Tarjeta de credito,TIENDA SUR
+1006,16/05/2024,BOTAS,CALZADO,5,$53.72,tarjeta,Tienda Sur
+1009,15/12/24,PANTAL?N,  Ropa,1,30.62,Transferencia,Tienda Sur
+1079,26/02/24, Gorra ,accesorios,3,52.04,efectivo,Tienda Sur
+1049,,chaqueta,Ropa,,,Tarjeta de credito,Tienda Sur
+1074,09/09/2024,Chaqueta,,1,45.33,  Transferencia,tienda sur
+1021,18/05/2024, Gafas de sol ,ACCESORIOS,dos,31.23, Tarjeta ,Tienda Sur
+1037,10/06/2024,sandalias, Calzado ,,54.06 USD,Efectivo,Tienda Sur
+1076,01-21-2025,Pantal?n,Ropa,1,52.71, efectivo ,Tienda Sur
+1068,25/10/24, Pantal?n ,ropa,,$ 50.20, Tarjeta ,Tienda Sur
+1034,24/02/2025,Camiseta,Ropa,2,46.72,  Transferencia,Tienda Sur
+1012,07/11/2024,Coj?n,Hogar,5,42.77,,Tienda Sur
+1027,16/12/24,Chaqueta,Ropa,1,$47.84,Efectivo,Tienda Sur
+1080,,Zapatillas,Calzado,,$80.81, Transferencia ,Tienda Sur
+1067,04/04/25,sandalias,Calzado,dos,88.84 USD,  Efectivo,tienda sur
+1093,08/05/24,  Sudadera,ropa,2,,efectivo,Tienda Sur
+1048,04-18-2024,botas,Calzado,2,$ 60.49,  efectivo,Tienda Sur
+1075,16/02/2024,MOCASINES, Calzado ,dos,62.82,TARJETA,Tienda Sur
+1056,14/03/24,Pantal?n, Ropa ,dos,27.56,Transferencia,Tienda Sur
+1045,24/03/2025,Sandalias,calzado,,$50.57,  Tarjeta de credito,Tienda Sur
+1072,03-11-2024, Camiseta , Ropa ,3,58.28,TARJETA, Tienda Sur 
+1008,04-24-2025,bolso,ACCESORIOS,2,22.44, Tarjeta , Tienda Sur 
+1084,14/12/24,Gorra,ACCESORIOS,2,21.84, Tarjeta de credito ,Tienda Sur
+1017,05-05-2024,Toalla,hogar,,50.45,transferencia,Tienda Sur
+1073,17/09/2024,  Botas,Calzado,5,$ 60.83,Efectivo,tienda sur
+1035,01-17-2024,l?mpara, Hogar ,dos,43.06,Transferencia,Tienda Sur
+1046,02/01/25,toalla, Hogar ,,64.99,Transferencia,Tienda Sur
+1054,11-25-2024,,Accesorios,dos,74.79,Tarjeta, Tienda Sur 
+1025,12/10/2024,camiseta,  Ropa,5,$77.62,EFECTIVO,Tienda Sur
+1078,16/03/2025, Mocasines ,Calzado,4,94.58,tarjeta de credito,Tienda Sur
+1001,03-24-2024,,  Accesorios,3,$31.87,TARJETA,Tienda Sur
+1089,14/07/2024,L?mpara,hogar,4,64.88 USD,,Tienda Sur
+1083,,Cintur?n,Accesorios,5,62.95,Tarjeta de credito,tienda sur
+1095,10/10/2024, Pantal?n , Ropa ,2,$ 43.30,TRANSFERENCIA,Tienda Sur
+1060,01-16-2025, Camiseta ,ropa,,75.69,TARJETA,Tienda Sur
+1036,16/02/2025,Bolso,  Accesorios,3,48.26,  efectivo,Tienda Sur
+1062,02/10/2024,,Accesorios,,,TARJETA,Tienda Sur
+1032,29/01/2024,Vestido,Ropa,1,$ 68.53, Efectivo ,Tienda Sur
+1040,03/02/2024,Sandalias, Calzado ,,50.89,TARJETA,Tienda Sur
+1001,03-24-2024,,  Accesorios,3,$31.87,TARJETA,Tienda Sur
+1003,30/06/2024, Botas ,CALZADO,1,57.89,EFECTIVO,TIENDA SUR
+1013,21/11/24,Chaqueta,ROPA,dos,$76.75, Tarjeta de credito ,Tienda Sur
+1065,,TOALLA,Hogar,4,24.87,Efectivo,Tienda Sur
+1094,05-12-2025,Gorra,  Accesorios,4,$34.33,TRANSFERENCIA,Tienda Sur
+1066,07/08/2024,zapatillas,Calzado,4,62.68,Tarjeta,Tienda Sur
+1040,03/02/2024,Sandalias, Calzado ,,50.89,TARJETA,Tienda Sur
+1047,10/06/24,toalla,hogar,,16.96,TARJETA DE CREDITO,  Tienda Sur
+1010,27/11/2024,Botas,  Calzado,3,$54.61,EFECTIVO,Tienda Sur
+1050,,Sandalias,CALZADO,dos,89.22,  Efectivo,Tienda Sur
+1014,03-28-2024,Gafas de sol,accesorios,1,$62.52,TARJETA,Tienda Sur
+1052,03-28-2025, Mocasines ,Calzado,3,, Efectivo ,Tienda Sur
+1063,14/05/2024,Sandalias,Calzado,1,65.61,Tarjeta de credito,Tienda Sur
+1081,17/11/24,  Mocasines,Calzado,1,$76.03,Efectivo,Tienda Sur
+1023,11-23-2024,BOLSO,  Accesorios,2,,transferencia,Tienda Sur
+1039,17/05/2024,RELOJ,  Accesorios,,49.02, Efectivo , Tienda Sur 
+1061,, Botas ,,1,$58.11,Tarjeta de credito,Tienda Sur
+1002,07-08-2024,GAFAS DE SOL,ACCESORIOS,1,22.25 USD,,Tienda Sur
+1033,27/04/2024, Gafas de sol ,Accesorios,4,36.61,  Efectivo,Tienda Sur
+1022,04-18-2025,Gorra,Accesorios,3,41.60, Efectivo ,Tienda Sur
+1045,24/03/2025,Sandalias,calzado,,$50.57,  Tarjeta de credito,Tienda Sur
+1011,02-06-2024,,CALZADO,dos,80.62,Tarjeta de credito,Tienda Sur
+1085,04/08/24,chaqueta,ROPA,3,75.81,EFECTIVO,Tienda Sur
+1055,22/08/24,SUDADERA,ropa,4,44.85,Efectivo,Tienda Sur
+1016,01-08-2025,cintur?n, Accesorios ,1,$62.53, Efectivo , Tienda Sur 
+1038,24/07/24,Cintur?n,Accesorios,3,$44.64, Tarjeta ,Tienda Sur
+1024,12-18-2024,  Manta,Hogar,5,61.51,Transferencia,Tienda Sur
+1069,,Zapatillas, Calzado ,4,56.34,Transferencia,Tienda Sur

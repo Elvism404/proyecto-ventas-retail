@@ -1,0 +1,101 @@
+﻿ID_Venta,Fecha,Producto,Categoria,Cantidad,Precio_Unitario,Metodo_Pago,Sucursal
+1048,05/05/2025,vaso, Hogar ,dos,43.76,  Tarjeta,Tienda Norte
+1022,2024-09-15, Coj?n ,  Hogar,5,$67.49,transferencia,Tienda Norte
+1090,19/03/2025,Reloj,Accesorios,5,,Tarjeta de credito,Tienda Norte
+1088,2025-03-13,mocasines,Calzado,,49.99,,TIENDA NORTE
+1063,2024-08-23, Pantal?n ,Ropa,1,$77.63,  Tarjeta,Tienda Norte
+1060,17/02/2025,cintur?n,Accesorios,1,54.03,tarjeta de credito,Tienda Norte
+1044,23/06/2024,cintur?n,,2,51.07 USD, TARJETA ,tienda norte
+1023,2024-11-04, Manta ,Hogar,3,47.40, efectivo ,Tienda Norte
+1059,2024-05-15, Vaso , Hogar ,1,$40.95,efectivo,Tienda Norte
+1031,02/08/2024,SUDADERA,ropa,4,34.38,  efectivo,Tienda Norte
+1095,21/11/2024,Vestido,ROPA,3,$52.76,TARJETA DE CREDITO,Tienda Norte
+1084,2024-04-26,sandalias,calzado,,$47.71,tarjeta,Tienda Norte
+1004,2024-05-20,Mocasines,  Calzado,1,64.18, TARJETA ,  Tienda Norte
+1029,2024-12-25,Cintur?n,ACCESORIOS,,29.69,Efectivo,Tienda Norte
+1055,2024-07-02, Sandalias ,Calzado,5,99.89,efectivo,Tienda Norte
+1070,2024-10-09,Sandalias,calzado,1,$97.28,Tarjeta,Tienda Norte
+1054,19/02/2024, Coj?n ,  Hogar,2,$60.33,transferencia,Tienda Norte
+1085,30/01/2025,pantal?n,ROPA,3,38.94,TARJETA,Tienda Norte
+1039,23-01-2025,Gafas de sol,Accesorios,dos,$ 34.72,efectivo,Tienda Norte
+1015,2024-10-29,chaqueta, Ropa ,1,65.61, Transferencia ,Tienda Norte
+1043,04/08/2024,Vestido,ropa,5,$51.06, efectivo , Tienda Norte 
+1047,20/04/2024,Sandalias,Calzado,4,54.48,  Tarjeta de credito,  Tienda Norte
+1057,25-06-2024,reloj,Accesorios,,26.19,transferencia,Tienda Norte
+1071,2024-05-30,Camiseta, Ropa ,2,27.67,EFECTIVO,Tienda Norte
+1064,2024-10-01,Vaso,Hogar,4,49.76, Tarjeta ,Tienda Norte
+1010,2024-12-12,Reloj,ACCESORIOS,dos,68.37, TARJETA ,Tienda Norte
+1002,2024-01-13, Camiseta ,Ropa,,$ 56.89, Tarjeta de credito ,Tienda Norte
+1038,2024-01-04, Sandalias ,Calzado,2,$ 89.19,efectivo,Tienda Norte
+1009,2024-02-22,Pantal?n,ropa,3,$29.37, Transferencia ,Tienda Norte
+1037,2025-03-21,vestido,Ropa,1,$74.18, Tarjeta de credito ,Tienda Norte
+1050,2024-06-21,Chaqueta,Ropa,,,Transferencia,Tienda Norte
+1053,13-07-2024,Chaqueta,Ropa,1,45.35, efectivo ,Tienda Norte
+1087,10-02-2024, Mocasines ,CALZADO,dos,$74.41,TARJETA,Tienda Norte
+1086,2024-05-28,l?mpara,hogar,2,15.45,Tarjeta de credito,Tienda Norte
+1013,06-10-2024, Manta , Hogar ,3,$ 60.14,  efectivo,tienda norte
+1042,2024-12-23, Botas ,calzado,1,$48.94, Transferencia ,Tienda Norte
+1072,28-02-2025,  Cintur?n,ACCESORIOS,,53.14,transferencia,Tienda Norte
+1078,2024-10-22, L?mpara ,hogar,,50.51,Efectivo,Tienda Norte
+1005,2024-05-05,BOTAS,  Calzado,,$ 72.03,EFECTIVO,TIENDA NORTE
+1074,12/11/2024, Bolso ,Accesorios,1,57, TARJETA ,Tienda Norte
+1089,2024-04-29,Botas,CALZADO,3,71.75, TARJETA ,Tienda Norte
+1041,2024-03-22,Cintur?n,Accesorios,4,72.71,  Tarjeta,Tienda Norte
+1062,08-01-2025,Gorra,  Accesorios,1,68.25,EFECTIVO,Tienda Norte
+1045,22/05/2024,  L?mpara,Hogar,,52.92,  Transferencia,Tienda Norte
+1040,2025-02-16,Zapatillas,Calzado,3,87.23,Transferencia,Tienda Norte
+1079,2024-04-08, Botas , Calzado ,dos,80.53, Tarjeta , Tienda Norte 
+1008,,  Bolso, Accesorios ,,$22.93,Tarjeta de credito,Tienda Norte
+1017,17/01/2024,VASO,,3,$ 34.19,  Efectivo,Tienda Norte
+1065,2024-03-04,  Chaqueta,Ropa,,59.42,tarjeta de credito,Tienda Norte
+1075,29-03-2025,CHAQUETA,ROPA,1,25.88,EFECTIVO,TIENDA NORTE
+1026,2024-04-11, Gorra , Accesorios ,2,74.92,Transferencia,Tienda Norte
+1036,18/02/2025, Manta ,Hogar,dos,17.49,tarjeta,Tienda Norte
+1035,2024-05-22,COJ?N, Hogar ,,$37.18, efectivo ,Tienda Norte
+1022,2024-09-15, Coj?n ,  Hogar,5,$67.49,transferencia,Tienda Norte
+1030,,Camiseta,Ropa,3,36.27 USD,efectivo,Tienda Norte
+1012,01-04-2025,Coj?n,HOGAR,3,65.07,  Transferencia,Tienda Norte
+1003,2025-01-14,Toalla,hogar,3,$41.65,Tarjeta de credito,Tienda Norte
+1025,14/10/2024,Toalla,  Hogar,dos,16.08,,Tienda Norte
+1024,2024-01-14, Gorra ,Accesorios,dos,65.43,TARJETA, Tienda Norte 
+1019,2024-02-17,SANDALIAS,CALZADO,1,66.53 USD, Tarjeta ,Tienda Norte
+1077,04-07-2024, Bolso ,Accesorios,3,33.59,efectivo,Tienda Norte
+1049,2025-01-25,toalla,Hogar,2,33.00,Tarjeta,Tienda Norte
+1028,2024-11-28, Reloj ,Accesorios,,, Tarjeta ,Tienda Norte
+1093,,Sudadera,Ropa,1,47.40,Efectivo,Tienda Norte
+1020,21-04-2024,l?mpara,  Hogar,1,30.29, Transferencia ,Tienda Norte
+1034,2024-10-28,reloj, Accesorios ,2,$ 24.20,  Tarjeta,Tienda Norte
+1046,20/03/2024,,Accesorios,3,,  TARJETA,Tienda Norte
+1051,22-02-2024,Toalla,Hogar,1,$66.64,efectivo,Tienda Norte
+1006,24-04-2024,vaso,Hogar,,27.15,TARJETA,Tienda Norte
+1088,2025-03-13,mocasines,Calzado,,49.99,,TIENDA NORTE
+1076,17/03/2025,Zapatillas,  Calzado,4,$ 69.62,TRANSFERENCIA,Tienda Norte
+1058,2024-11-05,, Ropa ,dos,42.17 USD,Efectivo,Tienda Norte
+1091,2024-02-21, Chaqueta ,ROPA,3,57.04,TARJETA,Tienda Norte
+1007,12-03-2024,chaqueta,Ropa,3,47.76,Tarjeta,Tienda Norte
+1067,2025-04-17,L?mpara,HOGAR,5,$43.44,tarjeta,Tienda Norte
+1083,04/12/2024,Botas,CALZADO,5,67.30,EFECTIVO,Tienda Norte
+1080,2024-12-26,  Mocasines,  Calzado,2,68.61 USD, TARJETA ,Tienda Norte
+1073,2024-11-17,Botas,  Calzado,1,52.01,efectivo, Tienda Norte 
+1052,2024-02-17,Cintur?n,Accesorios,dos,35.26,EFECTIVO,Tienda Norte
+1018,2024-01-16, Sudadera ,ROPA,2,$72.70,Tarjeta de credito,Tienda Norte
+1011,14-01-2025,Chaqueta, Ropa ,4,68.50,Efectivo,Tienda Norte
+1027,01/01/2025,ZAPATILLAS,Calzado,2,$72.62,EFECTIVO,TIENDA NORTE
+1094,2024-08-20,cintur?n,,,41.80, Tarjeta ,tienda norte
+1001,2024-02-27,sudadera,Ropa,1,65.63, Tarjeta ,Tienda Norte
+1016,04/08/2024,ZAPATILLAS,Calzado,3,83.01,  efectivo,Tienda Norte
+1061,2024-01-23, Mocasines , Calzado ,1,93.24 USD, Tarjeta de credito ,Tienda Norte
+1082,24-01-2024, L?mpara , Hogar ,1,50.14,TARJETA,Tienda Norte
+1051,22-02-2024,Toalla,Hogar,1,$66.64,efectivo,Tienda Norte
+1032,2024-04-22,Zapatillas, Calzado ,4,70.79,Tarjeta,TIENDA NORTE
+1081,,VASO,hogar,3,64.53,tarjeta, Tienda Norte 
+1056,2025-03-09,  Mocasines, Calzado ,4,$51.68,tarjeta,Tienda Norte
+1068,,Mocasines,calzado,4,54.89,Tarjeta de credito,Tienda Norte
+1021,29/04/2024,GAFAS DE SOL,ACCESORIOS,4,63.74,tarjeta,Tienda Norte
+1066,13/05/2025,vestido,ROPA,1,,TRANSFERENCIA,Tienda Norte
+1052,2024-02-17,Cintur?n,Accesorios,dos,35.26,EFECTIVO,Tienda Norte
+1069,2024-02-10,Vaso,Hogar,5,29.19,Transferencia,  Tienda Norte
+1033,2024-08-17, Botas ,Calzado,,62.29,tarjeta de credito,Tienda Norte
+1014,14-02-2024,  Gafas de sol,accesorios,1,69.48 USD, Tarjeta ,Tienda Norte
+1092,2024-07-13,Botas,calzado,,83.28 USD,Efectivo, Tienda Norte 
+1020,21-04-2024,l?mpara,  Hogar,1,30.29, Transferencia ,Tienda Norte
