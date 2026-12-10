@@ -1,0 +1,209 @@
+﻿ID_Venta,Fecha,Producto,Categoria,Cantidad,Precio_Unitario,Metodo_Pago,Sucursal,Total_Venta
+NOR-1048,2025-05-05,Vaso,Hogar,2,43.76,Tarjeta de crédito,Tienda Norte,87.52
+NOR-1022,2024-09-15,Cojín,Hogar,5,67.49,Transferencia,Tienda Norte,337.45
+NOR-1063,2024-08-23,Pantalón,Ropa,1,77.63,Tarjeta de crédito,Tienda Norte,77.63
+NOR-1060,2025-02-17,Cinturón,Accesorios,1,54.03,Tarjeta de crédito,Tienda Norte,54.03
+NOR-1044,2024-06-23,Cinturón,No especificado,2,51.07,Tarjeta de crédito,Tienda Norte,102.14
+NOR-1023,2024-04-11,Manta,Hogar,3,47.4,Efectivo,Tienda Norte,142.2
+NOR-1059,2024-05-15,Vaso,Hogar,1,40.95,Efectivo,Tienda Norte,40.95
+NOR-1031,2024-08-02,Sudadera,Ropa,4,34.38,Efectivo,Tienda Norte,137.52
+NOR-1095,2024-11-21,Vestido,Ropa,3,52.76,Tarjeta de crédito,Tienda Norte,158.28
+NOR-1004,2024-05-20,Mocasines,Calzado,1,64.18,Tarjeta de crédito,Tienda Norte,64.18
+NOR-1055,2024-02-07,Sandalias,Calzado,5,99.89,Efectivo,Tienda Norte,499.45
+NOR-1070,2024-09-10,Sandalias,Calzado,1,97.28,Tarjeta de crédito,Tienda Norte,97.28
+NOR-1054,2024-02-19,Cojín,Hogar,2,60.33,Transferencia,Tienda Norte,120.66
+NOR-1085,2025-01-30,Pantalón,Ropa,3,38.94,Tarjeta de crédito,Tienda Norte,116.82
+NOR-1039,2025-01-23,Gafas de sol,Accesorios,2,34.72,Efectivo,Tienda Norte,69.44
+NOR-1015,2024-10-29,Chaqueta,Ropa,1,65.61,Transferencia,Tienda Norte,65.61
+NOR-1043,2024-08-04,Vestido,Ropa,5,51.06,Efectivo,Tienda Norte,255.3
+NOR-1047,2024-04-20,Sandalias,Calzado,4,54.48,Tarjeta de crédito,Tienda Norte,217.92
+NOR-1071,2024-05-30,Camiseta,Ropa,2,27.67,Efectivo,Tienda Norte,55.34
+NOR-1064,2024-01-10,Vaso,Hogar,4,49.76,Tarjeta de crédito,Tienda Norte,199.04
+NOR-1010,2024-12-12,Reloj,Accesorios,2,68.37,Tarjeta de crédito,Tienda Norte,136.74
+NOR-1038,2024-04-01,Sandalias,Calzado,2,89.19,Efectivo,Tienda Norte,178.38
+NOR-1009,2024-02-22,Pantalón,Ropa,3,29.37,Transferencia,Tienda Norte,88.11
+NOR-1037,2025-03-21,Vestido,Ropa,1,74.18,Tarjeta de crédito,Tienda Norte,74.18
+NOR-1053,2024-07-13,Chaqueta,Ropa,1,45.35,Efectivo,Tienda Norte,45.35
+NOR-1087,2024-02-10,Mocasines,Calzado,2,74.41,Tarjeta de crédito,Tienda Norte,148.82
+NOR-1086,2024-05-28,Lámpara,Hogar,2,15.45,Tarjeta de crédito,Tienda Norte,30.9
+NOR-1013,2024-10-06,Manta,Hogar,3,60.14,Efectivo,Tienda Norte,180.42
+NOR-1042,2024-12-23,Botas,Calzado,1,48.94,Transferencia,Tienda Norte,48.94
+NOR-1074,2024-11-12,Bolso,Accesorios,1,57.0,Tarjeta de crédito,Tienda Norte,57.0
+NOR-1089,2024-04-29,Botas,Calzado,3,71.75,Tarjeta de crédito,Tienda Norte,215.25
+NOR-1041,2024-03-22,Cinturón,Accesorios,4,72.71,Tarjeta de crédito,Tienda Norte,290.84
+NOR-1062,2025-01-08,Gorra,Accesorios,1,68.25,Efectivo,Tienda Norte,68.25
+NOR-1040,2025-02-16,Zapatillas,Calzado,3,87.23,Transferencia,Tienda Norte,261.69
+NOR-1079,2024-08-04,Botas,Calzado,2,80.53,Tarjeta de crédito,Tienda Norte,161.06
+NOR-1017,2024-01-17,Vaso,No especificado,3,34.19,Efectivo,Tienda Norte,102.57
+NOR-1075,2025-03-29,Chaqueta,Ropa,1,25.88,Efectivo,Tienda Norte,25.88
+NOR-1026,2024-11-04,Gorra,Accesorios,2,74.92,Transferencia,Tienda Norte,149.84
+NOR-1036,2025-02-18,Manta,Hogar,2,17.49,Tarjeta de crédito,Tienda Norte,34.98
+NOR-1012,2025-04-01,Cojín,Hogar,3,65.07,Transferencia,Tienda Norte,195.21
+NOR-1003,2025-01-14,Toalla,Hogar,3,41.65,Tarjeta de crédito,Tienda Norte,124.95
+NOR-1025,2024-10-14,Toalla,Hogar,2,16.08,No especificado,Tienda Norte,32.16
+NOR-1024,2024-01-14,Gorra,Accesorios,2,65.43,Tarjeta de crédito,Tienda Norte,130.86
+NOR-1019,2024-02-17,Sandalias,Calzado,1,66.53,Tarjeta de crédito,Tienda Norte,66.53
+NOR-1077,2024-07-04,Bolso,Accesorios,3,33.59,Efectivo,Tienda Norte,100.77
+NOR-1049,2025-01-25,Toalla,Hogar,2,33.0,Tarjeta de crédito,Tienda Norte,66.0
+NOR-1020,2024-04-21,Lámpara,Hogar,1,30.29,Transferencia,Tienda Norte,30.29
+NOR-1034,2024-10-28,Reloj,Accesorios,2,24.2,Tarjeta de crédito,Tienda Norte,48.4
+NOR-1051,2024-02-22,Toalla,Hogar,1,66.64,Efectivo,Tienda Norte,66.64
+NOR-1076,2025-03-17,Zapatillas,Calzado,4,69.62,Transferencia,Tienda Norte,278.48
+NOR-1058,2024-05-11,No especificado,Ropa,2,42.17,Efectivo,Tienda Norte,84.34
+NOR-1091,2024-02-21,Chaqueta,Ropa,3,57.04,Tarjeta de crédito,Tienda Norte,171.12
+NOR-1007,2024-03-12,Chaqueta,Ropa,3,47.76,Tarjeta de crédito,Tienda Norte,143.28
+NOR-1067,2025-04-17,Lámpara,Hogar,5,43.44,Tarjeta de crédito,Tienda Norte,217.2
+NOR-1083,2024-12-04,Botas,Calzado,5,67.3,Efectivo,Tienda Norte,336.5
+NOR-1080,2024-12-26,Mocasines,Calzado,2,68.61,Tarjeta de crédito,Tienda Norte,137.22
+NOR-1073,2024-11-17,Botas,Calzado,1,52.01,Efectivo,Tienda Norte,52.01
+NOR-1052,2024-02-17,Cinturón,Accesorios,2,35.26,Efectivo,Tienda Norte,70.52
+NOR-1018,2024-01-16,Sudadera,Ropa,2,72.7,Tarjeta de crédito,Tienda Norte,145.4
+NOR-1011,2025-01-14,Chaqueta,Ropa,4,68.5,Efectivo,Tienda Norte,274.0
+NOR-1027,2025-01-01,Zapatillas,Calzado,2,72.62,Efectivo,Tienda Norte,145.24
+NOR-1001,2024-02-27,Sudadera,Ropa,1,65.63,Tarjeta de crédito,Tienda Norte,65.63
+NOR-1016,2024-08-04,Zapatillas,Calzado,3,83.01,Efectivo,Tienda Norte,249.03
+NOR-1061,2024-01-23,Mocasines,Calzado,1,93.24,Tarjeta de crédito,Tienda Norte,93.24
+NOR-1082,2024-01-24,Lámpara,Hogar,1,50.14,Tarjeta de crédito,Tienda Norte,50.14
+NOR-1032,2024-04-22,Zapatillas,Calzado,4,70.79,Tarjeta de crédito,Tienda Norte,283.16
+NOR-1056,2025-09-03,Mocasines,Calzado,4,51.68,Tarjeta de crédito,Tienda Norte,206.72
+NOR-1021,2024-04-29,Gafas de sol,Accesorios,4,63.74,Tarjeta de crédito,Tienda Norte,254.96
+NOR-1069,2024-10-02,Vaso,Hogar,5,29.19,Transferencia,Tienda Norte,145.95
+NOR-1014,2024-02-14,Gafas de sol,Accesorios,1,69.48,Tarjeta de crédito,Tienda Norte,69.48
+SUR-1044,2024-10-17,Vaso,Hogar,4,46.93,Efectivo,Tienda Sur,187.72
+SUR-1053,2025-04-13,Gafas de sol,Accesorios,3,64.05,Efectivo,Tienda Sur,192.15
+SUR-1088,2024-07-16,No especificado,Ropa,1,49.45,Tarjeta de crédito,Tienda Sur,49.45
+SUR-1051,2024-07-21,Chaqueta,Ropa,2,69.6,Tarjeta de crédito,Tienda Sur,139.2
+SUR-1030,2025-01-28,Toalla,Hogar,3,16.7,Tarjeta de crédito,Tienda Sur,50.1
+SUR-1029,2025-03-07,Sudadera,Ropa,2,40.1,Efectivo,Tienda Sur,80.2
+SUR-1064,2025-01-17,Manta,Hogar,2,30.92,Efectivo,Tienda Sur,61.84
+SUR-1028,2024-06-15,Cinturón,Accesorios,3,58.32,Tarjeta de crédito,Tienda Sur,174.96
+SUR-1091,2024-08-27,Lámpara,Hogar,3,60.68,Tarjeta de crédito,Tienda Sur,182.04
+SUR-1087,2024-02-02,Sandalias,Calzado,1,73.47,Tarjeta de crédito,Tienda Sur,73.47
+SUR-1058,2024-03-12,Chaqueta,Ropa,3,37.09,Transferencia,Tienda Sur,111.27
+SUR-1059,2024-05-06,Vaso,Hogar,1,54.19,Efectivo,Tienda Sur,54.19
+SUR-1041,2024-04-18,Vaso,No especificado,1,34.42,Tarjeta de crédito,Tienda Sur,34.42
+SUR-1070,2024-07-04,Zapatillas,Calzado,3,68.16,Tarjeta de crédito,Tienda Sur,204.48
+SUR-1018,2024-03-24,Lámpara,Hogar,3,30.15,Tarjeta de crédito,Tienda Sur,90.45
+SUR-1015,2024-09-30,Camiseta,Ropa,2,41.25,Tarjeta de crédito,Tienda Sur,82.5
+SUR-1020,2024-07-13,Cinturón,Accesorios,1,35.14,Efectivo,Tienda Sur,35.14
+SUR-1031,2025-02-01,Chaqueta,Ropa,1,28.85,Efectivo,Tienda Sur,28.85
+SUR-1038,2024-07-24,Cinturón,Accesorios,3,44.64,Tarjeta de crédito,Tienda Sur,133.92
+SUR-1077,2024-01-25,Botas,Calzado,2,70.11,Tarjeta de crédito,Tienda Sur,140.22
+SUR-1071,2024-04-22,Gorra,Accesorios,4,65.43,Tarjeta de crédito,Tienda Sur,261.72
+SUR-1042,2025-04-12,Vaso,Hogar,2,15.69,Efectivo,Tienda Sur,31.38
+SUR-1005,2024-12-09,Bolso,Accesorios,2,44.85,Efectivo,Tienda Sur,89.7
+SUR-1057,2024-05-15,Sudadera,Ropa,2,77.69,Tarjeta de crédito,Tienda Sur,155.38
+SUR-1026,2024-04-22,Vestido,Ropa,3,28.51,Efectivo,Tienda Sur,85.53
+SUR-1004,2024-04-17,Cinturón,Accesorios,2,36.46,Efectivo,Tienda Sur,72.92
+SUR-1092,2024-09-27,Cojín,Hogar,2,64.27,Tarjeta de crédito,Tienda Sur,128.54
+SUR-1019,2024-08-24,Gafas de sol,Accesorios,3,37.04,Tarjeta de crédito,Tienda Sur,111.12
+SUR-1006,2024-05-16,Botas,Calzado,5,53.72,Tarjeta de crédito,Tienda Sur,268.6
+SUR-1009,2024-12-15,Pantalón,Ropa,1,30.62,Transferencia,Tienda Sur,30.62
+SUR-1079,2024-02-26,Gorra,Accesorios,3,52.04,Efectivo,Tienda Sur,156.12
+SUR-1074,2024-09-09,Chaqueta,No especificado,1,45.33,Transferencia,Tienda Sur,45.33
+SUR-1021,2024-05-18,Gafas de sol,Accesorios,2,31.23,Tarjeta de crédito,Tienda Sur,62.46
+SUR-1076,2025-01-21,Pantalón,Ropa,1,52.71,Efectivo,Tienda Sur,52.71
+SUR-1034,2025-02-24,Camiseta,Ropa,2,46.72,Transferencia,Tienda Sur,93.44
+SUR-1012,2024-11-07,Cojín,Hogar,5,42.77,No especificado,Tienda Sur,213.85
+SUR-1027,2024-12-16,Chaqueta,Ropa,1,47.84,Efectivo,Tienda Sur,47.84
+SUR-1067,2025-04-04,Sandalias,Calzado,2,88.84,Efectivo,Tienda Sur,177.68
+SUR-1048,2024-04-18,Botas,Calzado,2,60.49,Efectivo,Tienda Sur,120.98
+SUR-1075,2024-02-16,Mocasines,Calzado,2,62.82,Tarjeta de crédito,Tienda Sur,125.64
+SUR-1056,2024-03-14,Pantalón,Ropa,2,27.56,Transferencia,Tienda Sur,55.12
+SUR-1072,2024-11-03,Camiseta,Ropa,3,58.28,Tarjeta de crédito,Tienda Sur,174.84
+SUR-1008,2025-04-24,Bolso,Accesorios,2,22.44,Tarjeta de crédito,Tienda Sur,44.88
+SUR-1084,2024-12-14,Gorra,Accesorios,2,21.84,Tarjeta de crédito,Tienda Sur,43.68
+SUR-1073,2024-09-17,Botas,Calzado,5,60.83,Efectivo,Tienda Sur,304.15
+SUR-1035,2024-01-17,Lámpara,Hogar,2,43.06,Transferencia,Tienda Sur,86.12
+SUR-1054,2024-11-25,No especificado,Accesorios,2,74.79,Tarjeta de crédito,Tienda Sur,149.58
+SUR-1025,2024-10-12,Camiseta,Ropa,5,77.62,Efectivo,Tienda Sur,388.1
+SUR-1078,2025-03-16,Mocasines,Calzado,4,94.58,Tarjeta de crédito,Tienda Sur,378.32
+SUR-1001,2024-03-24,No especificado,Accesorios,3,31.87,Tarjeta de crédito,Tienda Sur,95.61
+SUR-1089,2024-07-14,Lámpara,Hogar,4,64.88,No especificado,Tienda Sur,259.52
+SUR-1095,2024-10-10,Pantalón,Ropa,2,43.3,Transferencia,Tienda Sur,86.6
+SUR-1036,2025-02-16,Bolso,Accesorios,3,48.26,Efectivo,Tienda Sur,144.78
+SUR-1032,2024-01-29,Vestido,Ropa,1,68.53,Efectivo,Tienda Sur,68.53
+SUR-1003,2024-06-30,Botas,Calzado,1,57.89,Efectivo,Tienda Sur,57.89
+SUR-1013,2024-11-21,Chaqueta,Ropa,2,76.75,Tarjeta de crédito,Tienda Sur,153.5
+SUR-1094,2025-12-05,Gorra,Accesorios,4,34.33,Transferencia,Tienda Sur,137.32
+SUR-1066,2024-08-07,Zapatillas,Calzado,4,62.68,Tarjeta de crédito,Tienda Sur,250.72
+SUR-1010,2024-11-27,Botas,Calzado,3,54.61,Efectivo,Tienda Sur,163.83
+SUR-1014,2024-03-28,Gafas de sol,Accesorios,1,62.52,Tarjeta de crédito,Tienda Sur,62.52
+SUR-1063,2024-05-14,Sandalias,Calzado,1,65.61,Tarjeta de crédito,Tienda Sur,65.61
+SUR-1081,2024-11-17,Mocasines,Calzado,1,76.03,Efectivo,Tienda Sur,76.03
+SUR-1002,2024-08-07,Gafas de sol,Accesorios,1,22.25,No especificado,Tienda Sur,22.25
+SUR-1033,2024-04-27,Gafas de sol,Accesorios,4,36.61,Efectivo,Tienda Sur,146.44
+SUR-1022,2025-04-18,Gorra,Accesorios,3,41.6,Efectivo,Tienda Sur,124.8
+SUR-1011,2024-06-02,No especificado,Calzado,2,80.62,Tarjeta de crédito,Tienda Sur,161.24
+SUR-1085,2024-08-04,Chaqueta,Ropa,3,75.81,Efectivo,Tienda Sur,227.43
+SUR-1055,2024-08-22,Sudadera,Ropa,4,44.85,Efectivo,Tienda Sur,179.4
+SUR-1016,2025-08-01,Cinturón,Accesorios,1,62.53,Efectivo,Tienda Sur,62.53
+SUR-1024,2024-12-18,Manta,Hogar,5,61.51,Transferencia,Tienda Sur,307.55
+CEN-1059,2024-06-06,Sandalias,Calzado,3,83.55,Tarjeta de crédito,Tienda Centro,250.65
+CEN-1007,2025-01-19,Vestido,Ropa,2,34.05,Efectivo,Tienda Centro,68.1
+CEN-1056,2025-03-25,No especificado,Accesorios,2,21.84,Tarjeta de crédito,Tienda Centro,43.68
+CEN-1044,2025-02-02,Manta,Hogar,2,24.44,Efectivo,Tienda Centro,48.88
+CEN-1028,2025-12-04,Chaqueta,Ropa,2,32.49,Tarjeta de crédito,Tienda Centro,64.98
+CEN-1020,2025-03-24,Reloj,Accesorios,5,37.64,Tarjeta de crédito,Tienda Centro,188.2
+CEN-1063,2025-03-25,Mocasines,Calzado,3,81.68,Tarjeta de crédito,Tienda Centro,245.04
+CEN-1032,2024-01-06,Cinturón,Accesorios,4,51.49,Tarjeta de crédito,Tienda Centro,205.96
+CEN-1021,2025-01-03,Manta,Hogar,4,20.04,Tarjeta de crédito,Tienda Centro,80.16
+CEN-1034,2024-11-23,Gafas de sol,Accesorios,5,25.09,Tarjeta de crédito,Tienda Centro,125.45
+CEN-1008,2024-05-16,Toalla,No especificado,2,67.86,Tarjeta de crédito,Tienda Centro,135.72
+CEN-1089,2024-04-18,Camiseta,Ropa,1,77.12,Efectivo,Tienda Centro,77.12
+CEN-1072,2025-05-15,Botas,Calzado,5,64.59,Transferencia,Tienda Centro,322.95
+CEN-1095,2024-04-12,Vaso,Hogar,5,69.65,Tarjeta de crédito,Tienda Centro,348.25
+CEN-1055,2024-07-04,Pantalón,Ropa,1,28.38,Tarjeta de crédito,Tienda Centro,28.38
+CEN-1048,2024-01-01,Lámpara,Hogar,1,32.39,Efectivo,Tienda Centro,32.39
+CEN-1092,2025-01-21,Manta,Hogar,5,47.94,Tarjeta de crédito,Tienda Centro,239.7
+CEN-1053,2024-02-27,Cojín,Hogar,2,45.75,Transferencia,Tienda Centro,91.5
+CEN-1018,2025-03-05,Manta,Hogar,1,25.12,Transferencia,Tienda Centro,25.12
+CEN-1068,2025-01-09,Vaso,Hogar,2,50.45,Tarjeta de crédito,Tienda Centro,100.9
+CEN-1061,2024-01-30,Cojín,Hogar,1,39.23,Tarjeta de crédito,Tienda Centro,39.23
+CEN-1085,2025-03-22,Mocasines,Calzado,5,57.59,Efectivo,Tienda Centro,287.95
+CEN-1064,2024-10-17,Reloj,Accesorios,3,38.48,Tarjeta de crédito,Tienda Centro,115.44
+CEN-1080,2025-04-29,Botas,Calzado,3,48.03,Tarjeta de crédito,Tienda Centro,144.09
+CEN-1050,2024-06-14,Pantalón,Ropa,1,65.65,Tarjeta de crédito,Tienda Centro,65.65
+CEN-1037,2024-04-11,Vestido,Ropa,2,73.36,Transferencia,Tienda Centro,146.72
+CEN-1005,2025-03-29,Chaqueta,Ropa,3,72.1,Efectivo,Tienda Centro,216.3
+CEN-1081,2024-08-10,Reloj,Accesorios,5,42.95,Tarjeta de crédito,Tienda Centro,214.75
+CEN-1052,2024-10-01,No especificado,Accesorios,1,58.94,Efectivo,Tienda Centro,58.94
+CEN-1001,2024-12-14,Manta,Hogar,2,39.94,Tarjeta de crédito,Tienda Centro,79.88
+CEN-1019,2025-01-04,Camiseta,Ropa,1,33.86,Transferencia,Tienda Centro,33.86
+CEN-1047,2025-04-15,Gorra,Accesorios,3,74.97,No especificado,Tienda Centro,224.91
+CEN-1027,2024-09-16,Gorra,Accesorios,2,30.88,Efectivo,Tienda Centro,61.76
+CEN-1076,2024-03-05,Lámpara,Hogar,3,44.74,Efectivo,Tienda Centro,134.22
+CEN-1049,2024-02-11,Botas,No especificado,5,59.94,Transferencia,Tienda Centro,299.7
+CEN-1094,2024-12-19,Lámpara,Hogar,2,22.26,Tarjeta de crédito,Tienda Centro,44.52
+CEN-1014,2024-08-10,Pantalón,Ropa,1,33.91,Efectivo,Tienda Centro,33.91
+CEN-1017,2024-01-02,Camiseta,Ropa,1,74.14,Efectivo,Tienda Centro,74.14
+CEN-1015,2024-03-21,Vaso,Hogar,1,36.12,Tarjeta de crédito,Tienda Centro,36.12
+CEN-1077,2024-06-03,Sudadera,Ropa,1,51.79,Tarjeta de crédito,Tienda Centro,51.79
+CEN-1046,2024-09-28,Camiseta,Ropa,1,37.32,Tarjeta de crédito,Tienda Centro,37.32
+CEN-1091,2024-10-03,Gafas de sol,Accesorios,3,50.4,Transferencia,Tienda Centro,151.2
+CEN-1057,2025-03-01,Bolso,Accesorios,2,29.01,Tarjeta de crédito,Tienda Centro,58.02
+CEN-1026,2024-01-04,No especificado,Accesorios,3,35.28,Transferencia,Tienda Centro,105.84
+CEN-1003,2024-02-28,Camiseta,Ropa,2,36.45,Tarjeta de crédito,Tienda Centro,72.9
+CEN-1039,2024-07-10,Sudadera,Ropa,2,45.9,No especificado,Tienda Centro,91.8
+CEN-1060,2024-05-02,Vaso,Hogar,3,32.22,Tarjeta de crédito,Tienda Centro,96.66
+CEN-1079,2024-08-31,Sandalias,Calzado,4,75.48,Tarjeta de crédito,Tienda Centro,301.92
+CEN-1083,2024-05-15,Sandalias,Calzado,2,80.01,Efectivo,Tienda Centro,160.02
+CEN-1065,2025-04-29,Lámpara,Hogar,1,23.35,Efectivo,Tienda Centro,23.35
+CEN-1013,2024-05-30,Mocasines,Calzado,4,97.33,Efectivo,Tienda Centro,389.32
+CEN-1010,2024-11-24,No especificado,Accesorios,3,64.87,Tarjeta de crédito,Tienda Centro,194.61
+CEN-1062,2024-03-05,Gafas de sol,Accesorios,3,51.89,Efectivo,Tienda Centro,155.67
+CEN-1016,2024-08-20,Mocasines,Calzado,3,77.6,Efectivo,Tienda Centro,232.8
+CEN-1075,2025-01-27,Cojín,Hogar,1,44.58,Tarjeta de crédito,Tienda Centro,44.58
+CEN-1082,2024-03-25,No especificado,Calzado,3,74.78,Efectivo,Tienda Centro,224.34
+CEN-1031,2024-11-16,Manta,Hogar,2,52.55,Tarjeta de crédito,Tienda Centro,105.1
+CEN-1023,2025-05-12,Pantalón,Ropa,5,37.97,Efectivo,Tienda Centro,189.85
+CEN-1022,2024-05-14,Vaso,Hogar,1,58.62,Efectivo,Tienda Centro,58.62
+CEN-1004,2024-12-15,Lámpara,Hogar,4,41.89,Transferencia,Tienda Centro,167.56
+CEN-1030,2025-03-21,Vaso,Hogar,2,26.66,Efectivo,Tienda Centro,53.32
+CEN-1067,2024-02-13,Zapatillas,Calzado,3,93.69,Tarjeta de crédito,Tienda Centro,281.07
+CEN-1071,2024-05-02,Toalla,Hogar,3,28.44,Tarjeta de crédito,Tienda Centro,85.32
+CEN-1073,2025-01-24,Toalla,Hogar,1,15.01,Tarjeta de crédito,Tienda Centro,15.01
+CEN-1086,2024-11-06,Botas,Calzado,2,73.67,Tarjeta de crédito,Tienda Centro,147.34
+CEN-1006,2024-10-01,Vestido,Ropa,2,79.73,Tarjeta de crédito,Tienda Centro,159.46
+CEN-1084,2024-09-27,Bolso,Accesorios,2,49.12,Transferencia,Tienda Centro,98.24
+CEN-1069,2024-09-05,Reloj,Accesorios,3,25.89,Efectivo,Tienda Centro,77.67
